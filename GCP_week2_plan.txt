@@ -1,0 +1,58 @@
+Week 2 Plan (Day-by-Day):
+
+Concepts: Data Warehousing, Partitioning, Clustering, Optimization
+
+Day 1: Introduction to Data Warehousing & BigQuery Basics
+
+Concepts:
+
+ - What is a Data Warehouse?
+ - Difference between OLTP & OLAP
+ - Introduction to BigQuery (serverless, scalable)
+ - Why Partitioning matters (cost/performance)
+ - Partition types (ingestion-time, column-based)
+ - What is Clustering and how it complements Partitioning
+
+Resources:
+  
+  - https://cloud.google.com/bigquery/docs/
+  - https://www.coursera.org/learn/bigquery-for-data-analysts
+
+Hands-On:
+
+ - Create partitioned tables
+ - Query partitioned vs non-partitioned tables and compare performance
+   
+
+Day 2: Semi-Structured Data & JSON in BigQuery
+
+Concepts:
+ - Handling nested/repeated fields
+ - Working with JSON and arrays in BigQuery
+
+Hands-On:
+ -Query semi-structured data (e.g., nested JSON fields)
+ -Use UNNEST, JSON_EXTRACT, etc.
+
+
+Day 3: Visualization with Looker Studio + Mini Project
+
+Concepts:
+ - Connecting BigQuery to Looker Studio
+ - Basic dashboard building
+ - Sharing insights from queries
+
+Hands-On:
+ - Connect Looker Studio to your BigQuery dataset
+ - Build a dashboard (use any interesting public dataset)
+ - Present KPIs / metrics using filters & charts
+
+Day 4: Buffer to Cover Missed Topic
+
+Day 5: Recap & Team Discussion
+
+    Deliverables for Week 2
+
+    - Create partitioned tables
+    - Hands-On Demo Use of UNNEST, JSON_EXTRACT
+    - Looker Studio Dashboard

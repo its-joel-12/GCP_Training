@@ -1,0 +1,5 @@
+{"ProductID": 1, "Name": "Wireless Mouse", "Category": "Electronics", "Price": 25.99, "Stock": 120, "Rating": 4.5}
+{"ProductID": 2, "Name": "Gaming Keyboard", "Category": "Electronics", "Price": 49.99, "Stock": 75, "Rating": 4.7}
+{"ProductID": 3, "Name": "Bluetooth Speaker", "Category": "Audio", "Price": 34.50, "Stock": 90, "Rating": 4.3}
+{"ProductID": 4, "Name": "Running Shoes", "Category": "Footwear", "Price": 60.00, "Stock": 50, "Rating": 4.6}
+{"ProductID": 5, "Name": "Smartwatch", "Category": "Wearable", "Price": 99.99, "Stock": 30, "Rating": 4.8}

@@ -1,0 +1,51 @@
+Week 1: Introduction to Data Engineering & GCP Services
+
+
+Learning Objectives:
+	Understand the basics of Data Engineering.
+	Differentiate between ETL and ELT workflows.
+	Explore the key GCP services used in data engineering.
+	Set up the Google Cloud environment for hands-on practice.
+
+Topics Covered:
+	Concepts:
+		What is Data Engineering?
+		ETL vs ELT – Differences and Use Cases
+		Data Pipeline Architecture on GCP
+
+	GCP Services Introduced:
+		BigQuery – Cloud Data Warehouse
+		Cloud Storage – Scalable Object Storage
+		Cloud SQL – Managed Relational Databases
+		Dataflow – Serverless Data Processing
+
+Week 1 Plan (Day-by-Day):
+
+Day 1: Introduction to Data Engineering
+	Read: Google Cloud documentation on Data Engineering Basics.
+	Watch: Google Cloud Tech YouTube videos on ETL vs ELT.
+	Discuss: Real-world use cases of ETL vs ELT within the team.
+
+Day 2: Setting Up GCP Environment
+	Create a Google Cloud Project.
+	Set up billing (using free tier for now).
+	Enable BigQuery, Cloud Storage, and Cloud SQL APIs.
+
+Day 3: Hands-On with BigQuery & Cloud Storage
+	Create a Cloud Storage Bucket.
+	Upload a sample dataset (CSV or JSON).
+	Load the dataset into BigQuery using the UI & SQL commands.
+	Run basic SQL queries on the data in BigQuery.
+	
+Day 4: Buffer to Cover Missed Topic
+
+Day 5: Recap & Team Discussion
+	Share key takeaways from the hands-on exercises.
+	Discuss common challenges faced during setup.
+	Prepare for deeper exploration of BigQuery in Week 2.
+
+Deliverables for Week 1
+	Google Cloud Project setup.
+	Cloud Storage bucket with a sample dataset uploaded.
+	BigQuery table created and queried successfully.
+	Documented learnings and troubleshooting notes.

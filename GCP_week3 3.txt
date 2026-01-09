@@ -1,0 +1,81 @@
+Week 3 Plan (Day-by-Day):
+
+Concepts: Data Pipelines, Batch & Stream Processing, Transformations
+
+Day 1: Introduction to Data Pipelines & Beam Basics
+
+Concepts:
+
+ - What is a Data Pipeline? ETL vs ELT
+ - Apache Beam Programming Model:
+   - PCollection, PTransforms, Pipelines
+   - Batch vs Stream
+ - Unified Model: How Beam supports both types of processing
+
+Resources:
+  
+  - https://beam.apache.org/documentation/programming-guide/
+
+Hands-On:
+
+ - Setup local Apache Beam environment (Python or Java)
+ - Run a basic Apache Beam pipeline locally (read text file → transform → write output)
+ - Use DirectRunner
+
+
+Day 2: Dataflow + Batch ETL on GCP
+
+Concepts:
+ - What is Cloud Dataflow?
+ - Dataflow as Beam’s managed service
+ - How a Beam pipeline maps to a Dataflow job
+ - Benefits: autoscaling, monitoring, fault-tolerance
+Resources:
+ 
+ - https://cloud.google.com/dataflow/docs/overview
+
+Hands-On:
+
+ - Build a Beam Batch pipeline:
+  - Input: File from GCS
+  - Transform: Clean/Filter/Parse
+  - Output: BigQuery Table
+ - Deploy it on GCP using the **Dataflow runner**
+
+
+Day 3: Streaming with Pub/Sub & Dataflow
+
+Concepts:
+ - What is Cloud Pub/Sub?
+ - Windowing in Beam (Fixed, Sliding, Sessions)
+ - Event time vs Processing time
+ - Streaming pipeline architecture
+
+Resources:
+ - https://cloud.google.com/pubsub/docs/overview
+ - https://beam.apache.org/documentation/programming-guide/#windowing
+
+Hands-On:
+ - Create Pub/Sub topic & subscription
+ - Write a Beam pipeline:
+	- Ingest from Pub/Sub
+	- Apply windowing
+	- Sink to BigQuery or GCS
+ - Deploy streaming job to Dataflow
+
+Day 4: Buffer / Deep Dive Day
+
+Concepts:
+ - Catch up or retry failed pipeline deployments
+ - Deep dive into:
+   - Advanced transforms (ParDo, GroupByKey, CombineFn)
+   - Custom DoFns
+
+
+Day 5: Recap & Team Discussion
+
+ Deliverables for Week 3:
+
+   - One Batch pipeline deployed via Dataflow
+   - One Streaming pipeline using Pub/Sub
+   - Clear understanding of ETL in Beam

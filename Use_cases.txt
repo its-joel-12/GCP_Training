@@ -1,0 +1,64 @@
+Social media use cases:
+-----------------------
+Hashtag/Trend Popularity Tracker
+What: Track frequency and trending of hashtags across time windows (e.g., minute/hour/day).
+Stack:
+Stream tweets → Windowed aggregation
+Output trending topics to BigQuery or Firestore
+Visualize word clouds or trend graphs
+
+Use Case: Build a mini "Google Trends" clone for Twitter topics.
+
+---------------------------------------------------
+Geo-Heatmap of Conversations
+What: Visualize the location of tweets in real-time on a map.
+Stack:
+Use coordinates or place field in tweets
+Ingest to BigQuery → Visualize on Looker Studio or Kepler.gl
+
+Use Case: See where people are talking about a given topic most (e.g., festivals, protests).
+--------------------------------------------------------------
+Bonus: Combine with Other Data Sources
+Combine Twitter + weather data to see how people react to storms.
+Join Twitter + YouTube APIs to track how tweets impact video viewership.
+Twitter + Google Trends to analyze multi-platform sentiment or interest.
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+OpenWeatherMap API – Real-Time Data Engineering Use Cases
+---------------------------------------------------------
+City-wise Weather Monitoring Dashboard
+What: Monitor and visualize weather data (temp, humidity, wind, etc.) across multiple cities in real time.
+Stack:
+OpenWeatherMap API → Pub/Sub
+Stream to BigQuery or InfluxDB
+Visualize using Looker Studio / Grafana
+
+Use Case: Ideal for logistics, airlines, or travel companies managing routes in multiple regions.
+------------------------------------------------------------------------------------------
+
+Air Pollution Index Tracking
+What: Monitor air quality (via the Pollution API) and visualize/alert when PM2.5, PM10, etc., exceed thresholds.
+Stack:
+Stream AQI data → BigQuery
+Set alerts using scheduled queries or Cloud Functions
+
+Use Case: Environmental dashboards for cities, schools, and healthcare institutions.
+---------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
